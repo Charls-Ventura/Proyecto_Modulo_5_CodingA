@@ -1,0 +1,41 @@
+<div class="hero-box text-center text-lg-start">
+  <div class="row align-items-center g-4">
+    <div class="col-lg-7">
+      <h1 class="hero-title">Welcome to David Chu's China Bistro</h1>
+      <p class="mb-0">Fresh flavors, warm service, and a different surprise every time you click <strong>Specials</strong>.</p>
+    </div>
+    <div class="col-lg-5">
+      <div class="notice-box text-dark">
+        <p class="mb-2"><strong>Module 5 feature:</strong></p>
+        <p class="mb-0">The Specials tile below now opens a <strong>random menu category</strong> instead of a fixed one.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-4">
+  <div class="col-md-4">
+    <a class="tile-link" href="#" onclick="$dc.loadMenuCategories(); return false;">
+      <div class="tile-card">
+        <div class="tile-image menu-bg"></div>
+        <div class="tile-label">Menu</div>
+      </div>
+    </a>
+  </div>
+  <div class="col-md-4">
+    <a class="tile-link" href="#" onclick="$dc.loadMenuItems({{randomCategoryShortName}}); return false;">
+      <div class="tile-card">
+        <div class="tile-image specials-bg"></div>
+        <div class="tile-label">Specials</div>
+      </div>
+    </a>
+  </div>
+  <div class="col-md-4">
+    <a class="tile-link" href="https://maps.google.com/?q=China+Bistro" target="_blank" rel="noopener noreferrer">
+      <div class="tile-card">
+        <div class="tile-image map-bg"></div>
+        <div class="tile-label">Map</div>
+      </div>
+    </a>
+  </div>
+</div>
